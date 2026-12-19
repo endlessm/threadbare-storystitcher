@@ -2,8 +2,8 @@
 
 Dev mode is a copy of StoryStitcher for trying out new mechanics, tile sets and kits before learners see them.
 
-- Editor: https://endlessm.github.io/storystitcher/dev/
-- Village: https://endlessm.github.io/storystitcher/dev/village.html
+- Editor: https://endlessm.github.io/threadbare-storystitcher/dev/
+- Village: https://endlessm.github.io/threadbare-storystitcher/dev/village.html
 - To switch: StoryStitcher's Admin button (PIN) → Open Dev mode / Leave Dev mode.
 
 It runs the same code as the real StoryStitcher. The only difference is `dev/dev.js`, which the Dev pages load and the real pages never do. It:
